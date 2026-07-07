@@ -1,0 +1,14 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="20" y="20" width="80" height="55" rx="4" stroke="#E50914" stroke-width="2"/>
+  <ellipse cx="60" cy="47" rx="25" ry="18" fill="url(#paint0_radial)"/>
+  <path d="M55 75H65V88H55V75Z" fill="#E50914"/>
+  <path d="M45 88H75" stroke="#E50914" stroke-width="3" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(60 47) rotate(90) scale(18 25)">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="0.5" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#111827"/>
+    </radialGradient>
+  </defs>
+</svg>
