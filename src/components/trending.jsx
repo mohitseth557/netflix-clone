@@ -59,18 +59,23 @@ const movies = [
 const Trending = () => {
  
   return (
-    <div className='p-20'>
-        <h3 className='text-5xl  mb-10 px-10'>Trending Now</h3>
-        <div className="flex gap-15 overflow-x-auto scrollbar-hide py-6">
-  {movies.map((element) => (
-    <Moviecard
-      key={element.id}
-      movie={element}
-    />
-  ))}
-</div>
+  <section className="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-20 py-8 md:py-12">
+
+    <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-5 md:mb-8">
+      Trending Now
+    </h3>
+
+    <div className="flex gap-3 sm:gap-4 md:gap-5 overflow-x-auto scrollbar-hide py-4">
+      {movies.map((element, index) => (
+        <Moviecard
+          key={`${element.id}-${index}`}
+          movie={element}
+        />
+      ))}
     </div>
-  )
+
+  </section>
+)
 }
 
 export default Trending
